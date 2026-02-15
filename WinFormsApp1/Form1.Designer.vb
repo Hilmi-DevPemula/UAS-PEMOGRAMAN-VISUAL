@@ -47,7 +47,7 @@ Partial Class Form1
         TextBox1.Name = "TextBox1"
         TextBox1.Size = New Size(376, 18)
         TextBox1.TabIndex = 0
-        TextBox1.Text = "APLIKASI CEK KELULUSAN MAHASISWA"
+        TextBox1.Text = "APLIKASI CEK GRADE NILAI MAHASISWA"
         TextBox1.TextAlign = HorizontalAlignment.Center
         ' 
         ' btnBukaFile

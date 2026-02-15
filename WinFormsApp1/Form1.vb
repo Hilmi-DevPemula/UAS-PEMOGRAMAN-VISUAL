@@ -2,31 +2,31 @@
 
 Public Class Form1
 
-    ' KRITERIA D: PROCEDURE (FUNCTION)
+    ' PROCEDURE (FUNCTION)
     Private Function TentukanGrade(ByVal nilai As Integer) As String
-        ' KRITERIA B: PERCABANGAN (Sudah diperbaiki dari ElseStep ke ElseIf)
-        If nilai >= 4 Then
-            Return ""
+        ' PERCABANGAN 
+        If nilai >= 85 Then
+            Return "A LULUS"
         ElseIf nilai >= 75 Then
-            Return "LULUS"
+            Return "B LULUS"
         ElseIf nilai >= 60 Then
-            Return "TIDAK LULUS"
+            Return "C TIDAK LULUS"
         Else
-            Return "TIDAK LULUS"
+            Return "D TIDAK LULUS"
         End If
     End Function
 
-    ' KRITERIA D: PROCEDURE (SUB)
+    'PROCEDURE (SUB)
     Sub OlahData(ByVal jalurFile As String)
         Try
-            ' KRITERIA A: MEMBACA FILE
+            ' MEMBACA FILE
             Dim isiFile As String() = File.ReadAllLines(jalurFile)
 
             Hasil.Items.Clear()
             Hasil.Items.Add("HASIL ANALISIS DATA:")
             Hasil.Items.Add("----------------------")
 
-            ' KRITERIA C: PERULANGAN
+            'PERULANGAN
             For i As Integer = 0 To isiFile.Length - 1
                 Dim barisData As String = isiFile(i)
                 Dim kolom As String() = barisData.Split(","c)
@@ -45,7 +45,7 @@ Public Class Form1
         End Try
     End Sub
 
-    ' Memperbaiki Error BC31029 (Signature Tombol)
+
     Private Sub btnBukaFile_Click(sender As Object, e As EventArgs) Handles btnBukaFile.Click
         Dim dialog As New OpenFileDialog
         dialog.Filter = "Text Files (*.txt)|*.txt"
